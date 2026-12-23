@@ -23,6 +23,7 @@ Dit document zet alles op een rij wat in de lange chat "vergelijkingen en altern
 |---|---|---|
 | LEGO Iron Man 76344 | **Besteld 16 dec** | Gekozen boven C-3PO 75398 |
 | Lunchbox voor zijn zoon | **Besteld 16 dec** | Brabantia Make & Take Medium Jade Green (202605) |
+| Gourmetstel | **Gekocht 23 dec** | Tristar RA-2748 (Raclette 8), €30 |
 | Weegschaal Profitec Pro 300 | Advies gegeven | Timemore Black Mirror Mini, goedkoopste bol-aanbieder |
 | Trui voor kantoor | Open | Neiging: Napapijri Damavand half-zip |
 | LEGO bloemen | Open | Neiging: Plum Blossom 10369 |
@@ -75,6 +76,7 @@ Dit document zet alles op een rij wat in de lange chat "vergelijkingen en altern
 - **Lunchbox (besteld 16 dec):** Mepal Take a Break midi (19 × 12 × 7 cm, 900 ml, 220 g) is op. Brabantia 241345 is de Large (25,9 × 16,7 × 6,2 cm, 2 liter, tot 8 boterhammen), dus te groot. Brabantia 202605 is de Medium Jade Green (20 × 13,5 × 5,5 cm, 1,1 liter, 200 g, magnetron- en vriezerbestendig, 5 jaar garantie): grondoppervlak 270 tegenover 228 cm², ca. 18% groter. €9,95 bij Brabantia BE voor de beige variant; NL-prijs niet gecontroleerd.
 - **Smart screen 31,5" op wieltjes** (bol, CCMall, €599, merkloos, 1 review, tegenstrijdig 'LED/OLED', 50 Hz): sceptisch, afgeraden. Open vraag: waarvoor wilde hij het gebruiken (niet beantwoord).
 - **Pixel 10 Pro hoesjes:** besteld Ringke Onyx Magnetic grijs en Peak Design Everyday.
+- **Gourmetstel (gekocht 23 dec 2026):** Tristar RA-2748, 'Raclette 8', €30. Voor 8 personen volgens de doos; gebruik ongeveer 2 keer per jaar met 4 personen.
 
 ## 7. Niet vastgelegd (alleen onderwerp bekend)
 
