@@ -24,6 +24,7 @@ Dit document zet alles op een rij wat in de lange chat "vergelijkingen en altern
 | LEGO Iron Man 76344 | **Besteld 16 dec** | Gekozen boven C-3PO 75398 |
 | Lunchbox voor zijn zoon | **Besteld 16 dec** | Brabantia Make & Take Medium Jade Green (202605) |
 | Gourmetstel | **Gekocht 23 dec** | Tristar RA-2748 (Raclette 8), €30 |
+| Schoenen voor langs het voetbalveld | **Besteld 23 dec** | Adidas Terrex Trailmaker 2 GORE-TEX Speed Lace, maat 42 2/3, €85 |
 | Weegschaal Profitec Pro 300 | Advies gegeven | Timemore Black Mirror Mini, goedkoopste bol-aanbieder |
 | Trui voor kantoor | Open | Neiging: Napapijri Damavand half-zip |
 | LEGO bloemen | Open | Neiging: Plum Blossom 10369 |
@@ -69,6 +70,7 @@ Dit document zet alles op een rij wat in de lange chat "vergelijkingen en altern
 - **Trui voor kantoor:** Swedemount Nordkap half-zip olive melange (50% wol / 50% nylon, machinewas 30 °C, €77,99 op Zalando; eerder foutief €64,99 genoemd) tegenover Napapijri Damavand half-zip olive (100% wol, fijne was, €91,00, was €130, maat S nog 2 over). Verschil €13,01. Neiging Napapijri. Fijne was = wolprogramma op 30 °C of koud, niet met een gewone was, niet in de droger.
 - **Winkelmandje:** Vänner trui €65 (niet kantoor), Vanguard katoenen half-zip €89 (minder warm, wel redelijk).
 - **Kollekt (heren):** geen onafhankelijke kwaliteitsreviews gevonden; Trustpilot circa 4,8 (229 reviews, niet gecontroleerd op echte aankopen).
+- **Schoenen (besteld 23 dec 2026):** Adidas Terrex Trailmaker 2 GORE-TEX Speed Lace, maat 42 2/3, €85 bij Adidas. Voor langs het voetbalveld.
 - Eerder genoemd, conclusie niet vastgelegd: Welkoop/Veleste jas, Elevenate Pure 100.
 
 ## 6. Overige aankopen en technische keuzes
