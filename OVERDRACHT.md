@@ -25,6 +25,7 @@ Dit document zet alles op een rij wat in de lange chat "vergelijkingen en altern
 | Lunchbox voor zijn zoon | **Besteld 16 dec** | Brabantia Make & Take Medium Jade Green (202605) |
 | Gourmetstel | **Gekocht 23 dec** | Tristar RA-2748 (Raclette 8), €30 |
 | Schoenen voor langs het voetbalveld | **Besteld 23 dec** | Adidas Terrex Trailmaker 2 GORE-TEX Speed Lace, maat 42 2/3, €85 |
+| Telefoonhouder en lader voor in de auto | **Besteld 31 dec** | SP Connect SPC+ 15W en Buddi Power 89W, samen €54,68 |
 | Weegschaal Profitec Pro 300 | Advies gegeven | Timemore Black Mirror Mini, goedkoopste bol-aanbieder |
 | Trui voor kantoor | Open | Neiging: Napapijri Damavand half-zip |
 | LEGO bloemen | Open | Neiging: Plum Blossom 10369 |
@@ -79,6 +80,7 @@ Dit document zet alles op een rij wat in de lange chat "vergelijkingen en altern
 - **Smart screen 31,5" op wieltjes** (bol, CCMall, €599, merkloos, 1 review, tegenstrijdig 'LED/OLED', 50 Hz): sceptisch, afgeraden. Open vraag: waarvoor wilde hij het gebruiken (niet beantwoord).
 - **Pixel 10 Pro hoesjes:** besteld Ringke Onyx Magnetic grijs en Peak Design Everyday.
 - **Gourmetstel (gekocht 23 dec 2026):** Tristar RA-2748, 'Raclette 8', €30. Voor 8 personen volgens de doos; gebruik ongeveer 2 keer per jaar met 4 personen.
+- **Telefoonhouder en autolader (besteld 31 dec 2026):** SP Connect MagSafe-telefoonhouder voor de ventilatie (SPC+, draadloos laden 15W) en Buddi Power 89W-autolader (USB-A en USB-C, grijs), bij GSMpunt. €59,95 + €14,96 = €74,91, min 27% korting = €54,68, gratis verzending. Voor de Ford Focus 2023 en de Pixel 10 Pro. De lader is erbij genomen zodat de bijrijder op lange ritten ook kan laden.
 
 ## 7. Niet vastgelegd (alleen onderwerp bekend)
 
